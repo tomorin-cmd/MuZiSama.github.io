@@ -1,10 +1,33 @@
+/* ============================================================
+   字体
+   - 正文/标题：HarmonyOS Sans SC（华为开源，见 HarmonyOS-Sans-LICENSE.txt）
+   - 数字与代码：Geist Mono
+   子集化说明：HarmonyOS 字体只保留了本站实际用到的字符（约 330KB / 3 个字重），
+   新增文章后如需补字，运行 tools/build_fonts.py 重新生成。
+   ============================================================ */
+
 @font-face {
-  font-family: 'Geist';
+  font-family: 'HarmonyOS Sans SC';
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   font-display: swap;
-  src: url('../fonts/geist.woff2') format('woff2');
+  src: url('../fonts/harmonyos-sans-sc-400.woff2') format('woff2');
 }
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/harmonyos-sans-sc-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/harmonyos-sans-sc-700.woff2') format('woff2');
+}
+
 @font-face {
   font-family: 'Geist Mono';
   font-style: normal;
@@ -12,22 +35,3 @@
   font-display: swap;
   src: url('../fonts/geist-mono.woff2') format('woff2');
 }
-@font-face {
-  font-family: 'Noto Serif SC';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('../fonts/noto-serif-sc.woff2') format('woff2');
-}
-
-.geist_a71539c9-module__T19VSG__className { font-family: 'Geist', 'Geist Fallback'; font-style: normal; }
-.geist_a71539c9-module__T19VSG__variable { --font-geist-sans: 'Geist', 'Geist Fallback'; }
-.geist_mono_8d43a2aa-module__8Li5zG__className { font-family: 'Geist Mono', 'Geist Mono Fallback'; font-style: normal; }
-.geist_mono_8d43a2aa-module__8Li5zG__variable { --font-geist-mono: 'Geist Mono', 'Geist Mono Fallback'; }
-.noto_serif_sc_4b5b2b75-module__o_XRgq__className { font-family: 'Noto Serif SC', 'Noto Serif SC Fallback'; font-style: normal; }
-.noto_serif_sc_4b5b2b75-module__o_XRgq__variable { --font-serif: 'Noto Serif SC', 'Noto Serif SC Fallback'; }
-
-/* System fallbacks, mirroring the reference site's font fallback metrics */
-@font-face { font-family: 'Geist Fallback'; src: local(Arial); ascent-override: 95.94%; descent-override: 28.16%; line-gap-override: 0.0%; size-adjust: 104.76%; }
-@font-face { font-family: 'Geist Mono Fallback'; src: local(Arial); ascent-override: 74.67%; descent-override: 21.92%; line-gap-override: 0.0%; size-adjust: 134.59%; }
-@font-face { font-family: 'Noto Serif SC Fallback'; src: local('Microsoft YaHei'), local('PingFang SC'), local('SimSun'); }

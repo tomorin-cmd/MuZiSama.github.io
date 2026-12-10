@@ -1,82 +1,297 @@
 <!DOCTYPE html>
-<html lang="zh-CN" class="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable noto_serif_sc_4b5b2b75-module__o_XRgq__variable h-full antialiased">
+<html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>MuZiSama的博客</title>
-<meta name="description" content="ip山西/福建 主坑bangdream和lovelive，在补d4dj。推仓田真白 摩卡 高松灯 要乐奈 侍兼福来 爱城华恋 等。听夜鹿 真夜中 可惜夜等 jpop。欢迎扩列。玩明日方舟 邦多利 pjsk 1999 赛马娘 d4dj 喵斯快跑 学院偶像大师 phigros 终末地"/>
-<link rel="icon" href="assets/img/avatar.jpg"/>
-<link rel="apple-touch-icon" href="assets/img/avatar.jpg"/>
-<style>
-  #app-mount-root { opacity: 0; visibility: hidden; pointer-events: none; }
-  html.splash-seen #app-mount-root { opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
-</style>
-<link rel="stylesheet" href="assets/css/fonts.css"/>
-<link rel="stylesheet" href="assets/css/utilities-c.css"/>
-<link rel="stylesheet" href="assets/css/custom.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MuZiSama · 生活碎片</title>
+<meta name="description" content="MuZiSama 的个人小站：生活碎片相册、偶尔写写的文章，和两首一直在循环的歌。">
+<meta name="author" content="MuZiSama">
+<meta name="theme-color" content="#f6f3ff">
+<meta name="color-scheme" content="dark light">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MuZiSama">
+<meta property="og:title" content="MuZiSama · 生活碎片">
+<meta property="og:description" content="把喜欢的东西都放在这里：生活碎片、几篇文章、两首歌。">
+<meta property="og:url" content="https://tomorin-cmd.github.io/MuZiSama.github.io/">
+<meta property="og:image" content="https://tomorin-cmd.github.io/MuZiSama.github.io/assets/img/bg-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MuZiSama · 生活碎片">
+<meta name="twitter:description" content="把喜欢的东西都放在这里：生活碎片、几篇文章、两首歌。">
+<meta name="twitter:image" content="https://tomorin-cmd.github.io/MuZiSama.github.io/assets/img/bg-1.jpg">
+
+<link rel="icon" href="assets/img/avatar.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="assets/img/avatar.jpg">
+<link rel="preload" href="assets/img/splash-bg.jpg" as="image">
+<link rel="preload" href="assets/fonts/harmonyos-sans-sc-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/harmonyos-sans-sc-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+
+<script>
+  /* 在样式生效前定好主题，避免闪白/闪黑；系统要求减少动态效果时直接关动效 */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    /* 设备判断（沿用旧站规则）：屏幕宽高比 < 4:3 视为手机，>= 4:3 视为电脑。
+       手机端不显示音乐播放器，判断结果写到 html[data-device] 给 CSS 用。 */
+    if (window.innerWidth > 0 && window.innerHeight > 0) {
+      d.setAttribute('data-device', window.innerWidth / window.innerHeight < 4 / 3 ? 'mobile' : 'desktop');
+    }
+    try {
+      /* 默认日间模式：html 上已经写死 data-theme="light"；
+         只有手动切换过（存了 mz-theme-2）才覆盖，存储键换过一次，旧的深色记录不再生效 */
+      var t = localStorage.getItem('mz-theme-2');
+      if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.setAttribute('data-motion', 'off');
+      }
+    } catch (e) {}
+  })();
+</script>
 </head>
-<body class="w-screen overflow-x-hidden min-h-full flex flex-col relative transition-colors duration-1000 bg-slate-50 dark:bg-slate-950 font-serif">
+<body id="top">
 
-<div class="invisible"><div id="app-mount-root" class="flex-1 flex flex-col transition-opacity duration-1000"><div class="fixed inset-0 z-[-1] pointer-events-none overflow-hidden"><div id="bg-layers" class="absolute inset-0 z-[-10] overflow-hidden"><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-1.jpg);background-size:cover;background-position:center;opacity:1;visibility:visible"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-2.jpg);background-size:cover;background-position:center;opacity:0;visibility:visible"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-3.jpg);background-size:cover;background-position:center;opacity:0;visibility:hidden"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-4.jpg);background-size:cover;background-position:center;opacity:0;visibility:hidden"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-5.jpg);background-size:cover;background-position:center;opacity:0;visibility:hidden"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-6.jpg);background-size:cover;background-position:center;opacity:0;visibility:hidden"></div><div class="absolute inset-0 transition-opacity duration-[2000ms] ease-in-out transform-gpu" style="background-image:url(assets/img/bg-7.jpg);background-size:cover;background-position:center;opacity:0;visibility:visible"></div></div><div class="absolute inset-0 z-[-9] bg-fog bg-clarity transition-colors duration-1000"></div><div class="absolute inset-0 z-[-8] opacity-30 dark:opacity-20 mix-blend-color transition-opacity duration-1000 transform-gpu" style="background:linear-gradient(-45deg, #a18cd1, #fbc2eb, #a1c4fd, #c2e9fb);background-size:400% 400%;animation:gradientMove 15s ease infinite"></div><div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-white/40 dark:bg-indigo-900/20 blur-[100px] rounded-full z-[-7] md:mix-blend-overlay"></div><div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-indigo-400/30 dark:bg-purple-900/30 blur-[100px] rounded-full z-[-7] md:mix-blend-overlay"></div><div class="hidden md:block absolute inset-0 w-full h-full"><div class="transition-opacity duration-1000 opacity-100"><div id="firefly-layer" class="fixed inset-0 w-full h-full pointer-events-none z-10 overflow-hidden mix-blend-screen"><style>
-        /* 内层：纯粹的光芒呼吸闪烁 */
-        @keyframes fireflyBreathe {
-          0%, 100% { 
-            opacity: 0; 
-            transform: scale(0.3);
-          }
-          50% { 
-            opacity: 1; 
-            transform: scale(1.2); 
-            box-shadow: 0 0 10px 3px rgba(100, 255, 150, 0.8), 0 0 20px 6px rgba(50, 255, 100, 0.4);
-          }
-        }
+<a class="skip-link" href="#main">跳到正文</a>
 
-        /* 外层：四种不同的大范围随机漂浮轨迹 (利用 vw 和 vh 跨越屏幕) */
-        @keyframes float1 {
-          0%, 100% { transform: translate(0, 0); }
-          33% { transform: translate(10vw, -15vh); }
-          66% { transform: translate(-5vw, -20vh); }
-        }
-        @keyframes float2 {
-          0%, 100% { transform: translate(0, 0); }
-          33% { transform: translate(-12vw, 10vh); }
-          66% { transform: translate(8vw, 15vh); }
-        }
-        @keyframes float3 {
-          0%, 100% { transform: translate(0, 0); }
-          33% { transform: translate(15vw, 15vh); }
-          66% { transform: translate(-10vw, 5vh); }
-        }
-        @keyframes float4 {
-          0%, 100% { transform: translate(0, 0); }
-          33% { transform: translate(-15vw, -10vh); }
-          66% { transform: translate(10vw, -15vh); }
-        }
-      </style></div></div><div class="transition-opacity duration-1000 opacity-0"><div class="fixed inset-0 w-full h-full pointer-events-none z-10 overflow-hidden"><style>
-        @keyframes sakuraFall {
-          0% { transform: translate(0, -10vh) rotate(0deg); opacity: 0; }
-          10% { opacity: 1; }
-          80% { opacity: 1; }
-          100% { transform: translate(15vw, 110vh) rotate(360deg); opacity: 0; }
-        }
-      </style></div></div><div class="fixed bottom-0 left-0 w-full h-32 pointer-events-none z-10 overflow-hidden transition-colors duration-1000"><style>@keyframes swayWildGrass { 0% { transform: rotate(-5deg); } 100% { transform: rotate(15deg); } }</style></div></div></div><div class="hidden md:block"><div class="fixed top-28 h-[30vh] left-0 right-0 overflow-hidden pointer-events-none z-0"><style>
-        @keyframes float-left {
-          0% {
-            right: -100%;
-            transform: translateX(100%);
-          }
-          100% {
-            right: 100%;
-            transform: translateX(-100%);
-          }
-        }
-      </style></div></div><div class="relative z-10 flex-1 flex flex-col"><div class="min-h-screen relative pb-10"><div id="main-content" style="opacity:0;transform:translateY(20px)"><div class="w-full max-w-6xl mx-auto mt-10 px-4 sm:px-6 lg:px-10 relative z-10"><main class="flex flex-col gap-6 w-full mt-6"><div class="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full items-stretch"><div class="col-span-1 lg:col-span-7 flex flex-col"><div class="md:col-span-7 rounded-3xl bg-white/40 dark:bg-slate-800/50 backdrop-blur-md border border-white/40 dark:border-white/10 shadow-xl p-5 sm:p-6 md:p-8 flex flex-col justify-between transition-all duration-700 hover:scale-[1.01] cursor-pointer group relative overflow-hidden h-full min-h-[220px] md:min-h-[280px]"><div class="flex items-start justify-between relative z-10"><div class="flex items-center gap-4 md:gap-6 w-full"><div class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-xl md:rounded-2xl avatar-frame p-1 shadow-lg flex-shrink-0 transition-transform duration-500 group-hover:rotate-3"><img src="assets/img/avatar.jpg" alt="avatar" class="w-full h-full rounded-lg md:rounded-xl object-cover bg-white"/></div><div class="flex-1 min-w-0"><h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-1 md:mb-2 pb-1 leading-snug tracking-wider transition-colors duration-700 truncate">MuZiSama</h1><p class="text-xs sm:text-sm md:text-base text-slate-700 dark:text-slate-300 font-medium leading-relaxed max-w-md transition-colors duration-700">ip山西/福建  主坑bangdream和lovelive，在补d4dj。推仓田真白 摩卡 高松灯 要乐奈 侍兼福来 爱城华恋 等。听夜鹿 真夜中 可惜夜等 jpop。欢迎扩列。玩明日方舟 邦多利 pjsk 1999 赛马娘 d4dj 喵斯快跑 学院偶像大师 phigros 终末地</p></div></div></div><div class="flex flex-col md:flex-row items-center md:items-end justify-between mt-6 md:mt-8 gap-5 md:gap-6 relative z-10"><div class="flex gap-2 md:gap-3 flex-wrap justify-center md:justify-end w-full md:w-auto"><a href="https://space.bilibili.com/610894642" target="_blank" rel="noopener noreferrer"><div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/50 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 dark:hover:text-white transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm" title="bilibili"><svg class="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg></div></a><a href="https://www.douyin.com/user/self" target="_blank" rel="noopener noreferrer"><div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/50 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 dark:hover:text-white transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm" title="douyin"><svg class="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></div></a><a href="https://www.xiaohongshu.com/user/profile/606c55c5000000000101cc1a" target="_blank" rel="noopener noreferrer"><div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/50 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 dark:hover:text-white transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm" title="xiaohongshu"><svg class="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg></div></a><a href="https://x.com/bcgshbllm" target="_blank" rel="noopener noreferrer"><div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/50 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 dark:hover:text-white transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm" title="x"><svg class="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></div></a><a href="https://www.pixiv.net/users/108677681" target="_blank" rel="noopener noreferrer"><div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/50 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 dark:hover:text-white transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm" title="pixiv"><svg class="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.94 0A4.953 4.953 0 0 0 0 4.94v14.12A4.953 4.953 0 0 0 4.94 24h14.12A4.953 4.953 0 0 0 24 19.06c-.014 1.355 0-14.12 0-14.12A4.953 4.953 0 0 0 19.06 0Zm1.783 5.465h.904a.37.37 0 0 1 .31.17l.752 1.17a6.172 6.172 0 0 1 10.01 4.834 6.172 6.172 0 0 1-9.394 5.265v2.016a.37.37 0 0 1-.37.367H6.724a.37.37 0 0 1-.37-.367V5.834a.37.37 0 0 1 .37-.37m5.804 2.951a3.222 3.222 0 1 0-.002 6.443 3.222 3.222 0 0 0 .002-6.443"/></svg></div></a></div></div></div></div><div class="col-span-1 lg:col-span-5 flex flex-col hidden md:flex"><div id="music-player" class="h-full w-full rounded-3xl bg-white/40 dark:bg-slate-800/50 backdrop-blur-md border border-white/40 dark:border-white/10 shadow-xl p-6 flex flex-col transition-colors duration-700 relative overflow-hidden"><div class="absolute -top-20 -right-20 w-48 h-48 bg-indigo-500/20 blur-[50px] rounded-full transition-opacity duration-1000 opacity-30 pointer-events-none"></div><div class="flex items-center gap-4 relative z-10 flex-1 min-w-0"><div id="player-disc" class="w-24 h-24 rounded-full border-2 border-white/50 shadow-lg flex-shrink-0 overflow-hidden relative"><img id="player-cover" src="assets/img/player-cover-1.jpg" alt="cover" class="w-full h-full object-cover"/><div class="absolute inset-0 bg-black/10"></div><div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-5 bg-white/80 backdrop-blur-sm rounded-full border border-gray-300 shadow-inner"></div></div><div class="flex-col overflow-hidden w-full"><div class="flex items-center justify-between mb-1.5"><span id="player-badge" class="text-[10px] font-black text-indigo-500 dark:text-indigo-400 tracking-widest uppercase bg-white/50 dark:bg-slate-900/50 px-2 py-0.5 rounded-sm shadow-sm transition-colors duration-700">♪ 待播放</span></div><div class="flex items-center gap-3 min-w-0"><div id="player-title" class="text-base md:text-lg font-bold text-slate-800 dark:text-white truncate transition-colors duration-700 min-w-0">示例曲目 · 星河</div><div id="player-visualizer" aria-hidden="true"><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span><span class="player-bar"></span></div></div><div id="player-artist" class="text-xs text-slate-500 dark:text-slate-400 truncate transition-colors duration-700 mt-1">示例音乐</div></div></div><div class="relative z-10 mt-3"><input id="player-progress" type="range" min="0" max="1000" value="0" class="w-full" aria-label="播放进度"/><div class="flex justify-between text-[10px] text-slate-400 dark:text-slate-500 font-mono mt-1"><span id="player-time-current">00:00</span><span id="player-time-total">00:00</span></div></div><div class="flex items-center justify-between relative z-10 mt-1"><div class="flex items-center gap-1"><button id="player-volume-btn" class="w-8 h-8 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 transition-colors" title="静音"><svg id="player-volume-on" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg><svg id="player-volume-muted" class="w-4 h-4 opacity-0" fill="currentColor" viewBox="0 0 24 24"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.9 8.9 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg></button><input id="player-volume" type="range" min="0" max="100" value="70" class="w-16" aria-label="音量"/></div><div id="player-transport" class="flex items-center gap-1.5"><button id="player-prev" class="w-8 h-8 rounded-full bg-white/60 dark:bg-slate-700/50 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm active:scale-95" title="上一首"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button><button id="player-play" class="w-11 h-11 rounded-full bg-indigo-500 text-white shadow-lg hover:bg-indigo-600 transition-all duration-300 flex items-center justify-center active:scale-95 relative" title="播放/暂停"><svg id="player-play-icon" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg id="player-pause-icon" class="w-5 h-5 opacity-0 absolute" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg></button><button id="player-next" class="w-8 h-8 rounded-full bg-white/60 dark:bg-slate-700/50 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 transition-all duration-300 border border-white/40 dark:border-white/10 shadow-sm active:scale-95" title="下一首"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6v12z"/></svg></button></div></div></div></div></div><div class="gallery-section relative"><div class="gallery-marquee relative overflow-hidden"><div class="gallery-track"><div class="gallery-card"><img src="assets/img/gallery/g-01.jpg" alt="图集 01" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-02.jpg" alt="图集 02" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-03.jpg" alt="图集 03" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-04.jpg" alt="图集 04" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-05.jpg" alt="图集 05" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-06.jpg" alt="图集 06" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-07.jpg" alt="图集 07" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-08.jpg" alt="图集 08" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-01.jpg" alt="图集 01" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-02.jpg" alt="图集 02" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-03.jpg" alt="图集 03" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-04.jpg" alt="图集 04" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-05.jpg" alt="图集 05" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-06.jpg" alt="图集 06" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-07.jpg" alt="图集 07" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-08.jpg" alt="图集 08" loading="lazy"/></div></div></div><div class="gallery-marquee relative overflow-hidden mt-3"><div class="gallery-track"><div class="gallery-card"><img src="assets/img/gallery/g-09.jpg" alt="图集 09" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-10.jpg" alt="图集 10" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-11.jpg" alt="图集 11" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-12.jpg" alt="图集 12" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-13.jpg" alt="图集 13" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-14.jpg" alt="图集 14" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-15.jpg" alt="图集 15" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-16.jpg" alt="图集 16" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-09.jpg" alt="图集 09" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-10.jpg" alt="图集 10" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-11.jpg" alt="图集 11" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-12.jpg" alt="图集 12" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-13.jpg" alt="图集 13" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-14.jpg" alt="图集 14" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-15.jpg" alt="图集 15" loading="lazy"/></div><div class="gallery-card"><img src="assets/img/gallery/g-16.jpg" alt="图集 16" loading="lazy"/></div></div></div></div><div class="mt-1 relative"><div class="flex items-center justify-between mb-4 px-1"><span class="text-[10px] font-black text-indigo-500 dark:text-indigo-400 tracking-widest uppercase bg-white/50 dark:bg-slate-800/50 px-3 py-1 rounded-full border border-white/40 dark:border-white/10 shadow-sm">✦ 文章</span></div><div id="article-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div></div><div class="w-full mt-4"><div class="md:col-span-12 rounded-3xl bg-white/40 dark:bg-slate-800/50 backdrop-blur-md border border-white/40 dark:border-white/10 shadow-xl overflow-hidden flex flex-col md:flex-row items-stretch transition-colors duration-700 h-auto md:h-20 group"><div class="bg-slate-900 dark:bg-black text-white px-8 py-4 md:py-0 flex items-center justify-center font-mono text-2xl md:text-3xl font-black tracking-widest shadow-inner relative overflow-hidden group-hover:text-indigo-400 transition-colors"><div class="absolute inset-0 bg-gradient-to-b from-white/10 to-transparent pointer-events-none"></div><span id="site-clock">00:00:00</span></div><div class="flex-1 px-6 py-4 md:py-0 flex flex-wrap items-center justify-between gap-4 text-xs md:text-sm font-bold text-slate-600 dark:text-slate-300"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span><span>系统已稳定运行：<span id="site-uptime" class="text-indigo-600 dark:text-indigo-400 font-black"></span></span></div><div class="flex gap-2"><span class="px-2 py-1 bg-white/50 dark:bg-slate-700/50 rounded-md shadow-sm flex items-center gap-1 border border-white/40 dark:border-slate-600"><svg class="w-3.5 h-3.5 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>HTML5</span><span class="px-2 py-1 bg-white/50 dark:bg-slate-700/50 rounded-md shadow-sm flex items-center gap-1 border border-white/40 dark:border-slate-600"><svg class="w-3.5 h-3.5 text-blue-500" fill="currentColor" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002.255 2.716H7.231l.258 2.816h9.202l-.463 5.106-2.919.797-2.938-.805-.192-2.222H8.309l.288 4.368L12 19.86l5.786-1.564.804-9.145H7.376l-.218-2.738h12.3l-.168-2z"/></svg>CSS3</span><span class="px-2 py-1 bg-white/50 dark:bg-slate-700/50 rounded-md shadow-sm flex items-center gap-1 border border-white/40 dark:border-slate-600"><svg class="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>JavaScript</span></div></div></div></div></main></div></div></div></div><div class="hidden md:block"></div><div class="hidden md:block"><canvas id="ripple-canvas" class="fixed inset-0 pointer-events-none z-[9999]"></canvas></div><div id="theme-ball-wrap"><button id="theme-ball" class="w-12 h-12 rounded-full flex items-center justify-center shadow-xl backdrop-blur-xl border border-white/40 dark:border-white/10 transition-all duration-500 hover:scale-110 active:scale-95 bg-white/70 dark:bg-slate-800/80 text-slate-700 dark:text-white relative" title="切换日夜模式" aria-label="切换日夜模式"><svg id="theme-sun" class="w-6 h-6 opacity-0 scale-50 rotate-90 transition-all duration-500 absolute" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg id="theme-moon" class="w-6 h-6 opacity-100 rotate-0 scale-100 transition-all duration-500 absolute" fill="currentColor" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button></div></div><style>
-              @keyframes gradientMove { 
-                0% { background-position: 0% 50%; } 
-                50% { background-position: 100% 50%; } 
-                100% { background-position: 0% 50%; } 
-              }
-            </style></div>
-<script src="assets/js/app.js"></script>
+<!-- ==================== 开屏 ==================== -->
+<div class="splash" id="splash">
+  <div class="splash-bg" aria-hidden="true">
+    <img src="assets/img/splash-bg.jpg" alt="" width="1536" height="2174">
+  </div>
+  <canvas class="splash-canvas" id="splash-canvas" aria-hidden="true"></canvas>
+  <div class="splash-inner">
+    <div class="splash-avatar">
+      <span class="splash-ring" aria-hidden="true"></span>
+      <img src="assets/img/avatar.jpg" alt="MuZiSama 的头像" width="512" height="508">
+    </div>
+    <h1 class="splash-name">MuZiSama</h1>
+    <p class="splash-sub">把喜欢的东西，都放在这里</p>
+    <div class="splash-progress" aria-hidden="true"><i id="splash-progress"></i></div>
+  </div>
+  <p class="splash-foot">EST. 2026 · MADE BY HAND</p>
+</div>
+
+<!-- ==================== 背景 ==================== -->
+<div class="scene" aria-hidden="true">
+  <div class="scene-photos" id="scene-photos">
+    <div class="scene-photo is-active" style="background-image:url(assets/img/bg-1.jpg)" data-bg="assets/img/bg-1.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-2.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-3.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-4.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-5.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-6.jpg"></div>
+    <div class="scene-photo" data-bg="assets/img/bg-7.jpg"></div>
+  </div>
+  <div class="scene-tint"></div>
+  <canvas class="stars" id="stars"></canvas>
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+  <div class="petals" id="petals"></div>
+  <div class="grain"></div>
+  <div class="vignette"></div>
+</div>
+
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+<!-- ==================== 主体 ==================== -->
+<main id="main" class="wrap">
+
+  <!-- 个人卡 + 播放器 -->
+  <section class="hero" aria-label="关于我">
+    <article class="panel profile tilt reveal" data-tilt>
+      <div class="panel-glow" aria-hidden="true"></div>
+
+      <div class="profile-top">
+        <div class="avatar">
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <span class="avatar-glow" aria-hidden="true"></span>
+          <img src="assets/img/avatar.jpg" width="512" height="508" alt="MuZiSama 的头像">
+          <span class="spark spark-a" aria-hidden="true"></span>
+          <span class="spark spark-b" aria-hidden="true"></span>
+          <span class="spark spark-c" aria-hidden="true"></span>
+        </div>
+        <div class="identity">
+          <p class="eyebrow">PERSONAL ARCHIVE</p>
+          <h1 class="name">MuZiSama<span class="name-mark">.</span></h1>
+          <p class="handle">@muzisama · 人间游离中</p>
+        </div>
+      </div>
+
+      <p class="bio">ip山西/福建  主坑bangdream和lovelive，在补d4dj。推仓田真白 摩卡 高松灯 要乐奈 侍兼福来 爱城华恋 等。听夜鹿 真夜中 可惜夜等 jpop。欢迎扩列。玩明日方舟 邦多利 pjsk 1999 赛马娘 d4dj 喵斯快跑 学院偶像大师 phigros 终末地</p>
+
+      <ul class="tag-list" aria-label="兴趣标签">
+        <li>山西 / 福建</li>
+        <li>BanG Dream!</li>
+        <li>Love Live!</li>
+        <li>D4DJ</li>
+        <li>J-POP</li>
+        <li>游戏</li>
+      </ul>
+
+      <div class="profile-foot">
+        <div class="socials" role="list">
+          <a class="social" role="listitem" href="https://space.bilibili.com/610894642" target="_blank" rel="noopener noreferrer" aria-label="哔哩哔哩" data-tip="哔哩哔哩">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg>
+          </a>
+          <a class="social" role="listitem" id="douyin-btn" href="https://v.douyin.com/sahlEEsvBg4/" target="_blank" rel="noopener noreferrer" aria-label="抖音，抖音号 2244190571" data-tip="抖音 · 2244190571">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          </a>
+          <a class="social social-xhs" role="listitem" href="https://www.xiaohongshu.com/user/profile/606c55c5000000000101cc1a" target="_blank" rel="noopener noreferrer" aria-label="小红书" data-tip="小红书">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg>
+          </a>
+          <a class="social" role="listitem" href="https://x.com/bcgshbllm" target="_blank" rel="noopener noreferrer" aria-label="X（推特）" data-tip="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+          </a>
+          <a class="social" role="listitem" href="https://www.pixiv.net/users/108677681" target="_blank" rel="noopener noreferrer" aria-label="Pixiv" data-tip="Pixiv">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.94 0A4.953 4.953 0 0 0 0 4.94v14.12A4.953 4.953 0 0 0 4.94 24h14.12A4.953 4.953 0 0 0 24 19.06c-.014 1.355 0-14.12 0-14.12A4.953 4.953 0 0 0 19.06 0Zm1.783 5.465h.904a.37.37 0 0 1 .31.17l.752 1.17a6.172 6.172 0 0 1 10.01 4.834 6.172 6.172 0 0 1-9.394 5.265v2.016a.37.37 0 0 1-.37.367H6.724a.37.37 0 0 1-.37-.367V5.834a.37.37 0 0 1 .37-.37m5.804 2.951a3.222 3.222 0 1 0-.002 6.443 3.222 3.222 0 0 0 .002-6.443"/></svg>
+          </a>
+          <a class="social" role="listitem" href="https://github.com/tomorin-cmd?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tip="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.42.36.8 1.08.8 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+          </a>
+        </div>
+        <p class="welcome">欢迎扩列 <span aria-hidden="true">✿</span></p>
+      </div>
+    </article>
+
+    <aside class="panel player reveal" id="player" aria-label="音乐播放器">
+      <div class="panel-glow" aria-hidden="true"></div>
+      <div class="player-head">
+        <p class="eyebrow">NOW PLAYING</p>
+        <span class="player-badge" id="player-badge">待播放</span>
+      </div>
+
+      <div class="player-main">
+        <div class="vinyl-wrap">
+          <div class="vinyl" id="player-disc">
+            <img id="player-cover" src="assets/img/player-cover-1.jpg" width="600" height="600" alt="专辑封面">
+            <span class="vinyl-hole" aria-hidden="true"></span>
+            <span class="vinyl-sheen" aria-hidden="true"></span>
+          </div>
+          <div class="tonearm" id="tonearm" aria-hidden="true">
+            <span class="tonearm-pivot"></span>
+            <span class="tonearm-arm"></span>
+            <span class="tonearm-head"></span>
+          </div>
+        </div>
+
+        <div class="track">
+          <p class="track-title" id="player-title">迷星叫</p>
+          <p class="track-artist" id="player-artist">MyGO</p>
+          <div class="viz" id="player-visualizer" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="progress">
+        <input id="player-progress" type="range" min="0" max="1000" value="0" step="1" aria-label="播放进度">
+        <div class="times">
+          <span id="player-time-current">00:00</span>
+          <span id="player-time-total">00:00</span>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <button class="ctrl" id="player-prev" type="button" aria-label="上一首">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+        </button>
+        <button class="ctrl ctrl-play" id="player-play" type="button" aria-label="播放">
+          <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+        <button class="ctrl" id="player-next" type="button" aria-label="下一首">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6v12z"/></svg>
+        </button>
+
+        <div class="volume">
+          <button class="ctrl ctrl-small" id="player-volume-btn" type="button" aria-label="静音">
+            <svg class="icon-vol" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+            <svg class="icon-mute" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.9 8.9 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg>
+          </button>
+          <input id="player-volume" type="range" min="0" max="100" value="70" step="1" aria-label="音量">
+        </div>
+      </div>
+
+      <ul class="playlist" id="playlist" aria-label="播放列表"></ul>
+    </aside>
+  </section>
+
+  <!-- 生活碎片 -->
+  <section class="section gallery reveal" id="gallery" aria-labelledby="gallery-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">LIFE FRAGMENTS · 生活碎片</p>
+        <h2 id="gallery-title">把日子摊开看</h2>
+      </div>
+      <p class="section-note">拖动逛逛 · 点开看大图</p>
+    </div>
+
+    <div class="marquee" data-dir="1">
+      <div class="marquee-track" id="gallery-row-1"></div>
+    </div>
+    <div class="marquee" data-dir="-1">
+      <div class="marquee-track" id="gallery-row-2"></div>
+    </div>
+    <p class="hand-note">今天也有好好生活 <span aria-hidden="true">✿</span></p>
+  </section>
+
+  <!-- 文章 -->
+  <section class="section journal reveal" id="journal" aria-labelledby="journal-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">JOURNAL · 随手记</p>
+        <h2 id="journal-title">偶尔写点东西</h2>
+      </div>
+      <p class="section-note" id="article-count">共 3 篇</p>
+    </div>
+    <div class="article-grid" id="article-list"></div>
+  </section>
+
+  <!-- 状态条 -->
+  <section class="panel status reveal" aria-label="站点状态">
+    <div class="panel-glow" aria-hidden="true"></div>
+    <div class="status-clock">
+      <span id="site-clock">00:00:00</span>
+      <small>LOCAL TIME</small>
+    </div>
+    <div class="status-meta">
+      <p><span class="live-dot" aria-hidden="true"></span>在站第 <b id="site-uptime">—</b> 天</p>
+      <p>最新文章 <b id="site-updated">—</b></p>
+    </div>
+    <div class="status-chips" aria-label="技术栈">
+      <span class="chip"><i class="chip-dot dot-html" aria-hidden="true"></i>HTML5</span>
+      <span class="chip"><i class="chip-dot dot-css" aria-hidden="true"></i>CSS3</span>
+      <span class="chip"><i class="chip-dot dot-js" aria-hidden="true"></i>JavaScript</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> MuZiSama</span>
+    <span class="footer-mid">手写 HTML / CSS / JavaScript，没有框架</span>
+    <span class="footer-credit">字体 HarmonyOS Sans © Huawei Device</span>
+    <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+  </footer>
+</main>
+
+<!-- 右下角控制 -->
+<div class="dock">
+  <button class="dock-btn" id="theme-btn" type="button" aria-label="切换日夜主题" data-tip="日夜切换">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <style>
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .splash { display: none !important; }
+  </style>
+  <p class="noscript">这个站点需要 JavaScript 才能显示文章和照片，请在浏览器设置里打开它。</p>
+</noscript>
+
+<script src="assets/data/articles.js"></script>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
